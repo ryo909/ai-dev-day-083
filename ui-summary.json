@@ -1,0 +1,11 @@
+{
+  "title": "寄り道手荷物ループ",
+  "archetype": "route_trace",
+  "interaction_model": "path_toggle_between_routes",
+  "primary_layout": "story_hero_with_network_stage",
+  "result_presentation_style": "highlighted_route_graph_and_steps",
+  "palette_motif": "紹介ルートネイビー",
+  "main_cta": "紹介ルートで試す",
+  "intro_variant": "route_story",
+  "ui_variant": "route"
+}
